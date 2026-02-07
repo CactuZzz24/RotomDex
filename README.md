@@ -5,7 +5,7 @@
 
 Resumen
 -------
-Aplicación móvil multiplataforma desarrollada con Flutter y GraphQL que actúa como una Pokédex moderna. Incluye UI/UX avanzado, consumo de API GraphQL, persistencia local, accesibilidad y características gamificadas.
+Aplicación móvil multiplataforma desarrollada con Flutter y GraphQL que actúa como una Pokédex moderna. Incluye UI/UX avanzado, consumo de API GraphQL, persistencia local, accesibilidad y características gamificadas. Fue desarrollada como proyecto final de la materia de desarrollo movil en conjunto de mi compañero [@xPshycho](https://github.com/xPshycho)
 
 Tabla de contenidos
 -------------------
